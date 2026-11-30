@@ -27,6 +27,7 @@
 
 | **Date** | **Title** | **Organization**  |  **Code**  |
 | :-----------: | :-------------: | :----------------------: |  :----------------------: |
+|2026/01/09|[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)|Apple, Duke University|[Code](https://github.com/apple/ml-over-searching)<br>![](https://img.shields.io/github/stars/apple/ml-over-searching.svg?style=social)|
 |2024/10/10|[HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly](https://arxiv.org/pdf/2410.02694?)|Princeton|[Code](https://github.com/princeton-nlp/HELMET)<br>![](https://img.shields.io/github/stars/princeton-nlp/HELMET.svg?style=social)|
 |2024/08/16|[RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models](https://aclanthology.org/2024.acl-long.585)                               |                    NewsBreak                    |           [Code](https://github.com/ParticleMedia/RAGTruth) <br>![](https://img.shields.io/github/stars/ParticleMedia/RAGTruth.svg?style=social)           |
 |2024/08/16|[RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation](http://arxiv.org/abs/2408.08067)                               |                    Amazon                    |           [Code](https://github.com/amazon-science/RAGChecker) <br>![](https://img.shields.io/github/stars/amazon-science/RAGChecker.svg?style=social)           |
